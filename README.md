@@ -28,53 +28,39 @@
 
 ## Tech stack
 
+<div align="center">
 <table>
   <tr>
-    <td><b>Languages</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,js,ts,html,css&amp;theme=dark">
-        <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&amp;theme=light" height="40" alt="Python, Java, JavaScript, TypeScript, HTML, CSS">
-      </picture>
-    </td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python"><br><sub><b>Python</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java"><br><sub><b>Java</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript"><br><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript"><br><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML"><br><sub><b>HTML</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS"><br><sub><b>CSS</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=django" width="48" height="48" alt="Django"><br><sub><b>Django</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI"><br><sub><b>FastAPI</b></sub></td>
   </tr>
   <tr>
-    <td><b>Backend</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=django,fastapi,flask&amp;theme=dark">
-        <img src="https://skillicons.dev/icons?i=django,fastapi,flask&amp;theme=light" height="40" alt="Django, FastAPI, Flask">
-      </picture>
-    </td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=flask" width="48" height="48" alt="Flask"><br><sub><b>Flask</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL"><br><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL"><br><sub><b>MySQL</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" alt="SQLite"><br><sub><b>SQLite</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB"><br><sub><b>MongoDB</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase"><br><sub><b>Supabase</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker"><br><sub><b>Docker</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git"><br><sub><b>Git</b></sub></td>
   </tr>
   <tr>
-    <td><b>Databases</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,supabase&amp;theme=dark">
-        <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,supabase&amp;theme=light" height="40" alt="PostgreSQL, MySQL, SQLite, MongoDB, Supabase">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td><b>DevOps &amp; tools</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,vscode&amp;theme=dark">
-        <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,vscode&amp;theme=light" height="40" alt="Docker, Git, GitHub, GitHub Actions, Vercel, VS Code">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,tailwind,bootstrap&amp;theme=dark">
-        <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap&amp;theme=light" height="40" alt="React, Tailwind CSS, Bootstrap">
-      </picture>
-    </td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub"><br><sub><b>GitHub</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="Actions"><br><sub><b>Actions</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel"><br><sub><b>Vercel</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code"><br><sub><b>VS Code</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React"><br><sub><b>React</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind"><br><sub><b>Tailwind</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="Bootstrap"><br><sub><b>Bootstrap</b></sub></td>
   </tr>
 </table>
+</div>
 
 **Also:** Django REST Framework · JWT · bcrypt · OTP flows · Razorpay · SMTP · HTMX · Swagger / OpenAPI · pytest · Django TestCase · Ruff · Black · pre-commit
 
