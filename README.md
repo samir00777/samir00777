@@ -1,16 +1,124 @@
-## Hi there 👋
+<!-- Profile README for github.com/samir00777. Update the numbers when they change. -->
 
-<!--
-**samir00777/samir00777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samir00777/samir00777/main/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samir00777/samir00777/main/banner-light.svg">
+  <img src="https://raw.githubusercontent.com/samir00777/samir00777/main/banner-dark.svg" width="100%" alt="Samir Karavadara, Python Backend Developer. Django, FastAPI, Flask, REST APIs, PostgreSQL.">
+</picture>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://samir-zeta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FFD43B?style=for-the-badge&amp;logo=vercel&amp;logoColor=0B0D12" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/samir-karavadara-120341329"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/samir00777/samir00777/blob/main/RESUME.md"><img src="https://img.shields.io/badge/Resume-3776AB?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=white" alt="Résumé"></a>
+  <a href="mailto:karavadarasamir92@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="center">I build Python backends that get the hard parts right.</h3>
+<p align="center">Payments, user roles, search and checkout, built with Django and FastAPI and backed by tests.</p>
+
+---
+
+## About
+
+- 🎓 **B.Tech in Computer Science & Engineering** at LJ University, Ahmedabad (class of 2028)
+- 💼 **Former Python Django Developer Intern at BrainyBeam**: shipped 4 Django projects and wrote 10,000+ lines of Python
+- 🧪 **I test what I build**: 75 tests in Blood Bank, 31 in Balmoral Running, 800+ in my gym platform GainzFit
+- 🌱 **Learning now**: machine learning with scikit-learn, pandas and NumPy
+- 📫 **Open to Python and Django backend internships**: karavadarasamir92@gmail.com
+
+## Tech stack
+
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,js,ts,html,css&amp;theme=dark">
+        <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&amp;theme=light" height="40" alt="Python, Java, JavaScript, TypeScript, HTML, CSS">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=django,fastapi,flask&amp;theme=dark">
+        <img src="https://skillicons.dev/icons?i=django,fastapi,flask&amp;theme=light" height="40" alt="Django, FastAPI, Flask">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,supabase&amp;theme=dark">
+        <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,supabase&amp;theme=light" height="40" alt="PostgreSQL, MySQL, SQLite, MongoDB, Supabase">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>DevOps &amp; tools</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,vscode&amp;theme=dark">
+        <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,vscode&amp;theme=light" height="40" alt="Docker, Git, GitHub, GitHub Actions, Vercel, VS Code">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,tailwind,bootstrap&amp;theme=dark">
+        <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap&amp;theme=light" height="40" alt="React, Tailwind CSS, Bootstrap">
+      </picture>
+    </td>
+  </tr>
+</table>
+
+**Also:** Django REST Framework · JWT · bcrypt · OTP flows · Razorpay · SMTP · HTMX · Swagger / OpenAPI · pytest · Django TestCase · Ruff · Black · pre-commit
+
+## Featured projects
+
+| Project | What it does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| 🏋️ **GainzFit** | One platform for a gym chain: members join, check in, book classes and log training, while trainers and staff run the business. 22 Django apps · 808 tests · 6 user roles. *In progress.* | Django · HTMX · Chart.js · Leaflet | [Repo](https://github.com/samir00777/GYM) |
+| 🛍️ **PreLoved** | Marketplace for pre-owned goods with paid featured ads. Razorpay payments are HMAC-verified and applied with row locks, and seller numbers stay private behind call requests. | Django · Razorpay · PostgreSQL | [Repo](https://github.com/samir00777/Pre-Loved) |
+| 🏃 **Balmoral Running** | E-commerce store and seller portal for a Canadian running-apparel brand: synonym-aware live search, guest-cart merge at login, atomic checkout. 46 products · 292 variants · 31 tests. | Django · AJAX · Tailwind | Private client repo |
+| 🩸 **Blood Bank System** | Admin, donor and patient roles, stock for 8 blood groups, approval workflows and email OTP reset with a 10-minute expiry. 75 tests. | Django · SQLite · Bootstrap | [Repo](https://github.com/samir00777/Blood-Bank-System) |
+| 🔐 **Task Management API** | REST API with JWT (HS256, 1-hour expiry) and bcrypt. Users can only touch their own tasks, and Swagger docs come built in. | FastAPI · MySQL · JWT | [Repo](https://github.com/samir00777/Task-Management-REST-API-using-FastAPI-MySQL-and-JWT.) |
+| 🚗 **PassDrive** | Monorepo foundation for a UK driving-school platform: Django REST backend, React + TypeScript website, CI on GitHub Actions. | DRF · React · TypeScript | [Repo](https://github.com/samir00777/PassDrive-UK-Driving-School-Management-System) |
+
+**More on my profile:** [CineBook-AI](https://github.com/samir00777/CineBook-AI) (movie booking with Django, MongoDB and the TMDb API) · [Secure Complaint](https://github.com/samir00777/Secure-Complaint) (Flask and Supabase complaint portal with OTP checks) · [PrintNest](https://github.com/samir00777/PrintNest---3D-Printing-E-Commerce-Platform) (3D-printing e-commerce platform) · [Setu](https://github.com/samir00777/Setu) (offline voice assistant in Python, in progress)
+
+## How I build
+
+| Rule | What it means in my code |
+| :--- | :--- |
+| **Money moves once** | Payments are verified on the server and applied inside a transaction with row locks, so they can't be applied twice. |
+| **Each role sees only its own data** | Access is checked on the server for every role: admins, sellers, donors, members. |
+| **Nothing ships untested** | Django TestCase and pytest suites, with CI on GitHub Actions. |
+| **Fail safe, not silent** | Codes expire, uploads are checked, user HTML is cleaned, and errors say what to do next. |
+
+## Experience
+
+### Python Django Developer Intern · BrainyBeam
+*2026*
+
+Built and delivered 4 Django projects: a classifieds marketplace (PreLoved), a blood bank system, a driving-school platform (PassDrive) and an e-commerce store with a seller portal (Balmoral Running). Wrote 10,000+ lines of Python and worked in a pull-request-based Git workflow with feature branches.
+
+## Certifications
+
+- Exploratory Data Analysis for Machine Learning · IBM
+- Introduction to HTML, CSS & JavaScript · IBM
+- Inheritance and Data Structures in Java · University of Pennsylvania
+- Introduction to Java · LearnQuest
+
+## Right now
+
+- 🔨 Building **GainzFit**, a Django platform for a gym chain
+- 🧭 Rebuilding my portfolio site
+- 📚 Learning machine learning
+- 🔎 Looking for a Python backend internship
+
+<p align="center"><sub>Ahmedabad, India · IST (UTC+5:30) · <a href="https://samir-zeta.vercel.app">samir-zeta.vercel.app</a></sub></p>
